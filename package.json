@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "node": "^22.19.0"
+  },
+  "name": "mern_stack_1.0",
+  "version": "1.0.0",
+  "description": "This is the Basic MERN Stack Web Developmnt from Scratch",
+  "main": "app.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Durga Bahadur Shrestha",
+  "license": "ISC"
+}
+
