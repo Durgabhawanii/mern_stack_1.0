@@ -22,3 +22,15 @@ numbers.push(6);
 console.log("Stack after push: " + numbers);
 numbers.pop();
 console.log("Stack after pop: " + numbers);
+//queue
+const queue = [1, 2, 3];
+queue.push(4);
+console.log("Queue after push: " + queue);
+queue.shift();
+console.log("Queue after shift: " + queue);
+
+//  function
+const greetUser = (name) => {
+    return "Hello, " + name + "!";
+};
+console.log(greetUser("Durga"));
